@@ -98,13 +98,16 @@ dl.meta dd{margin:0}
 #vestnik h2{color:#c8102e}
 #partitura{--pb:#0e0e0e;--pi:#f3f1ea;--pl:#333;--pa:#f3f1ea;--pt:#0e0e0e}
 
-/* about */
-.about-me .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
-.about-me h2{font-size:clamp(30px,4vw,48px)}
-.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:8px}
-.skills h3{font-family:Onest,sans-serif;font-weight:600;font-size:17px;margin-bottom:6px}
-.skills p{color:var(--mute);font-size:15px;margin:0}
-@media(max-width:760px){.about-me .wrap{grid-template-columns:1fr}.skills{grid-template-columns:1fr}}
+/* skills */
+.about-me .wrap{border-top:1px solid var(--line);padding-top:clamp(24px,3vw,40px)}
+.about-me{padding-top:0}
+.about-me h2{font-size:clamp(30px,4vw,48px);margin-bottom:28px}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,3vw,48px)}
+.skills h3{font-family:Onest,sans-serif;font-weight:600;font-size:18px;line-height:1.3;margin-bottom:6px}
+.skills p{color:var(--mute);font-size:16px;margin:0}
+.skills a{color:var(--ink);text-underline-offset:3px}
+@media(max-width:950px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills{grid-template-columns:1fr;gap:22px}}
 footer{color:var(--mute);font-size:14px;padding:20px max(5vw,16px) 32px}
 
 /* viewer */
@@ -122,12 +125,12 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 <header class="top"><div class="wrap">
   <b>Аделина Дранова</b>
   <nav>
+    <a href="#about">Навыки</a>
     <a href="#segment">Сегмент</a>
     <a href="#zaprude">На запруде</a>
     <a href="#partitura">Партитура</a>
     <a href="#shosse">80-е шоссе</a>
     <a href="#vestnik">Зимний вестник</a>
-    <a href="#about">Навыки</a>
   </nav>
 </div></header>
 
@@ -144,6 +147,19 @@ dialog .pv{left:8px}dialog .nx{right:8px}
     <a href="#partitura"><img src="img/pa00.jpg" alt="Обложка проекта «Партитура»: рука на клавишах и ноты"><span>Партитура<br><small>коворкинг, 2026</small></span></a>
     <a href="#shosse"><img src="img/sh04.jpg" alt="Макет кафе «80-е шоссе»: красный автобус и здание кафе"><span>80-е шоссе<br><small>кафе, 2025</small></span></a>
     <a href="#vestnik"><img src="img/ve-cover.jpg" alt="Вышитые снегири на белых карманах красной одежды из коллекции «Зимний вестник»"><span>Зимний вестник<br><small>коллекция одежды, 2025</small></span></a>
+  </div>
+</div></section>
+
+<!-- ============ НАВЫКИ ============ -->
+<section class="band about-me" id="about"><div class="wrap">
+  <h2>Навыки</h2>
+  <div class="skills">
+    <div><h3>Дизайн печатных изданий</h3><p>В зине <a href="#segment">«Сегмент»</a> я разделила страницы на три полосы. Их можно листать по отдельности и собирать новых шахматных коней.</p></div>
+    <div><h3>Плакатная графика</h3><p>Для проекта <a href="#zaprude">«На запруде»</a> я создала серию из трёх афиш в технике цифрового коллажа. Буквы в названии сложила из веток.</p></div>
+    <div><h3>Объёмное макетирование</h3><p>Для макета банного комплекса <a href="#zaprude">«На запруде»</a> я собрала домики из веток, покрыла их мхом и воссоздала запруду из прутьев.</p></div>
+    <div><h3>Дизайн интерьера</h3><p>В проекте коворкинга <a href="#partitura">«Партитура»</a> я превратила белые клавиши фортепиано в ступени винтовой лестницы, а чёрные — в рабочие столы.</p></div>
+    <div><h3>Зонирование пространства</h3><p>В кафе <a href="#shosse">«80-е шоссе»</a> я разместила кухню в автобусе, под навесом устроила зону напитков с бензоколонками, а в здании кафе — зал со столиками.</p></div>
+    <div><h3>Пошив и декор одежды</h3><p>Для коллекции <a href="#vestnik">«Зимний вестник»</a> я сшила одежду по своим эскизам. Для декора использовала вышивку гладью и роспись по ткани акриловыми красками.</p></div>
   </div>
 </div></section>
 
@@ -337,17 +353,6 @@ dialog .pv{left:8px}dialog .nx{right:8px}
       <button><img src="img/ve-photo6.jpg" alt="Вышитые снегири на карманах и варежки из экомеха" width="960" height="1280" loading="lazy"></button>
       <button><img src="img/ve-photo4.jpg" alt="Снегири на ветке рябины на спинке жилета" width="880" height="1280" loading="lazy"></button>
     </div>
-  </div>
-</div></section>
-
-<!-- ============ НАВЫКИ ============ -->
-<section class="band about-me" id="about"><div class="wrap">
-  <h2>Навыки</h2>
-  <div class="skills">
-    <div><h3>Дизайн среды и интерьера</h3><p>Концепция пространства, функциональное зонирование, работа с образом и атмосферой места</p></div>
-    <div><h3>Макетирование</h3><p>Черновые и чистовые объёмные макеты, работа с натуральными материалами</p></div>
-    <div><h3>Графика</h3><p>Зины, мудборды, коллажи, серии плакатов, ассоциативные карты</p></div>
-    <div><h3>Костюм и текстиль</h3><p>Эскизы коллекции, пошив, вышивка гладью, роспись по ткани</p></div>
   </div>
 </div></section>
 
