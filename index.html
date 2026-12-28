@@ -80,11 +80,16 @@ dl.meta dd{margin:0}
 
 /* palettes: each project in its own colours, same in both themes */
 #segment{--pb:#e9e5db;--pi:#201b19;--pl:#bfb8ab;--pa:#4e3a32;color-scheme:light}
-.zine-final{grid-template-columns:repeat(3,minmax(0,1fr))}
-.zine-final button:first-child{grid-column:1/-1}
+.zine-final{grid-template-columns:2fr repeat(3,minmax(0,1fr))}
+.zine-final button{display:grid;gap:7px;font-size:14px;font-weight:500}
+.zine-final img{aspect-ratio:909/1280;object-fit:contain;background:white}
+.zine-final button:first-child img{aspect-ratio:1800/1269}
+@media(max-width:950px){
+  .zine-final{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 6px}
+  .zine-final button:first-child{grid-column:1/-1}
+}
 @media(max-width:600px){
   #segment .draft-spreads{grid-template-columns:1fr}
-  .zine-final{gap:6px}
 }
 #zaprude{--pb:#2d3a2b;--pi:#efe9db;--pl:#4b5a47;--pa:#c9b48a;--pt:#1e271d}
 #shosse{--pb:#c3201f;--pi:#fff;--pl:#e0605f;--pa:#111;--pt:#fff}
@@ -158,20 +163,12 @@ dialog .pv{left:8px}dialog .nx{right:8px}
     </dl>
   </div>
 
-  <div class="stage"><h3>Готовый зин<small>Обложка и три страницы. Два разреза на каждой странице позволяют отдельно перелистывать голову, туловище и основание коня.</small></h3>
+  <div class="stage"><h3>Готовый зин<small>Голову, туловище и основание коня можно перелистывать по отдельности.</small></h3>
     <div class="g zine-final">
-      <button><img src="img/seg01.jpg" alt="Разворот обложки «Сегмента» с белыми фрагментами коня на чёрном фоне" width="1800" height="1269" loading="lazy"></button>
-      <button><img src="img/seg02.jpg" alt="Страница зина с тремя частями шахматного коня" width="909" height="1280" loading="lazy"></button>
-      <button><img src="img/seg12.jpg" alt="Вторая страница зина: конь с вытянутой мордой и широкой шеей" width="909" height="1280" loading="lazy"></button>
-      <button><img src="img/seg13.jpg" alt="Третья страница зина: конь с острым ухом и низким основанием" width="909" height="1280" loading="lazy"></button>
-    </div>
-  </div>
-
-  <div class="stage"><h3>Поиск формы<small>Как меняется силуэт коня при наложении, повороте и разрезании</small></h3>
-    <div class="g c3">
-      <button><img src="img/seg04.jpg" alt="Шахматный конь с мягкой растушёвкой" width="907" height="1280" loading="lazy"></button>
-      <button><img src="img/seg03.jpg" alt="Три полупрозрачных силуэта коня разного размера" width="907" height="1280" loading="lazy"></button>
-      <button><img src="img/seg05.jpg" alt="Цельная фигура коня и композиция из её фрагментов" width="907" height="1280" loading="lazy"></button>
+      <button><img src="img/seg01.jpg" alt="Разворот обложки «Сегмента» с белыми фрагментами коня на чёрном фоне" width="1800" height="1269" loading="eager"><span>Обложка</span></button>
+      <button><img src="img/seg02.jpg" alt="Страница зина с тремя частями шахматного коня" width="909" height="1280" loading="eager"><span>Вариант 1</span></button>
+      <button><img src="img/seg12.jpg" alt="Вторая страница зина: конь с вытянутой мордой и широкой шеей" width="909" height="1280" loading="eager"><span>Вариант 2</span></button>
+      <button><img src="img/seg13.jpg" alt="Третья страница зина: конь с острым ухом и низким основанием" width="909" height="1280" loading="eager"><span>Вариант 3</span></button>
     </div>
   </div>
 
@@ -185,7 +182,7 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 
   <div class="stage"><h3>Черновые развороты<small>От разворота к развороту круг растёт, а силуэт коня меняет пропорции.</small></h3>
     <div class="g c3 draft-spreads">
-      <button><img src="img/seg09.jpg" alt="Перевёрнутый конь слева и маленький круг справа" width="1280" height="909" loading="lazy"></button>
+      <button><img src="img/seg09-upright.jpg" alt="Маленький круг слева и шахматный конь справа" width="1280" height="909" loading="lazy"></button>
       <button><img src="img/seg10.jpg" alt="Белый круг и силуэт коня на тёмном развороте" width="1280" height="909" loading="lazy"></button>
       <button><img src="img/seg11.jpg" alt="Большой круг и тёмный силуэт коня на светлом развороте" width="1280" height="909" loading="lazy"></button>
     </div>
