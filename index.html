@@ -32,10 +32,10 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 @media(max-width:900px){header.top{position:static}html{scroll-padding-top:0}}
 
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:-.01em}
-.hero .lead{font-size:clamp(17px,1.6vw,20px);margin-top:24px}
-.hero .dirs{color:var(--mute);margin-top:18px;font-size:15px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:-.01em;margin-bottom:24px}
+.hero p{font-size:clamp(16px,1.3vw,18px);line-height:1.5}
+.hero p:last-child{margin-bottom:0}
 .covers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .covers a{display:block;text-decoration:none;position:relative}
 .covers img{width:100%;aspect-ratio:3/4.4;object-fit:cover;transition:transform .3s}
@@ -134,8 +134,9 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 <section class="band hero"><div class="wrap">
   <div>
     <h1>Аделина Дранова</h1>
-    <p class="lead">Портфолио. Графический дизайн, дизайн среды и интерьера, костюм и текстиль.</p>
-    <p class="dirs">Зин, мудборд, плакат и коллаж, зонирование, объёмный макет, эскиз и пошив коллекции.</p>
+    <p>В седьмом классе я решила заняться дизайном одежды и поступила в креативный класс. Там мы с нуля учились строить выкройки, моделировать и шить.</p>
+    <p>Мне нравится проходить весь путь от первого эскиза до готовой вещи. Я пробую разные техники и материалы, уделяю много внимания деталям. После долгой работы особенно приятно взять в руки то, что я сама придумала и сделала вручную.</p>
+    <p>Хочу попробовать себя в разных направлениях дизайна, развить насмотренность, а затем углубиться в дизайн среды. Мне хочется создавать пространства, где людям удобно учиться, общаться и отдыхать.</p>
   </div>
   <div class="covers">
     <a href="#segment"><picture><source media="(max-width:600px)" srcset="img/seg01.jpg"><img src="img/seg02.jpg" alt="Шахматный конь из зина «Сегмент»"></picture><span>Сегмент<br><small>зин, 2026</small></span></a>
