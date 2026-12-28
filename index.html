@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Аделина Дранова — портфолио</title>
-<meta name="description" content="Портфолио Аделины Драновой. Банный комплекс «На запруде», кафе «80-е шоссе», коллекция одежды «Зимний вестник» и коворкинг «Партитура».">
+<meta name="description" content="Портфолио Аделины Драновой. Зин «Сегмент», банный комплекс «На запруде», кафе «80-е шоссе», коворкинг «Партитура» и коллекция одежды «Зимний вестник».">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,20 +29,25 @@ header.top b{font-family:Unbounded,sans-serif;font-weight:500;font-size:15px}
 nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:15px}
 nav a{text-decoration:none;padding:8px 0;color:var(--mute)}
 nav a:hover,nav a:focus-visible{color:var(--ink)}
-@media(max-width:700px){header.top{position:static}html{scroll-padding-top:0}}
+@media(max-width:900px){header.top{position:static}html{scroll-padding-top:0}}
 
 /* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
 .hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:-.01em}
 .hero .lead{font-size:clamp(17px,1.6vw,20px);margin-top:24px}
 .hero .dirs{color:var(--mute);margin-top:18px;font-size:15px}
-.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.covers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 .covers a{display:block;text-decoration:none;position:relative}
 .covers img{width:100%;aspect-ratio:3/4.4;object-fit:cover;transition:transform .3s}
 .covers a:hover img{transform:translateY(-4px)}
 .covers span{display:block;font-size:14px;margin-top:8px;line-height:1.3}
 .covers small{color:var(--mute);font-size:13px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.covers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){
+  .covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .covers a:first-child{grid-column:span 2}
+  .covers a:first-child img{aspect-ratio:595/420}
+}
 
 /* project bands */
 .proj{background:var(--pb);color:var(--pi)}
@@ -74,6 +79,12 @@ dl.meta dd{margin:0}
 .note{font-size:14px;opacity:.75;margin-top:6px}
 
 /* palettes: each project in its own colours, same in both themes */
+#segment{--pb:#e9e5db;--pi:#201b19;--pl:#bfb8ab;--pa:#4e3a32;color-scheme:light}
+.zine-final{grid-template-columns:2fr 1fr}
+@media(max-width:600px){
+  .zine-final,#segment .draft-spreads{grid-template-columns:1fr}
+  .zine-final button:last-child{width:62%;justify-self:center}
+}
 #zaprude{--pb:#2d3a2b;--pi:#efe9db;--pl:#4b5a47;--pa:#c9b48a;--pt:#1e271d}
 #shosse{--pb:#c3201f;--pi:#fff;--pl:#e0605f;--pa:#111;--pt:#fff}
 #shosse .stage .g{background:#111;padding:10px}
@@ -105,10 +116,11 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 <header class="top"><div class="wrap">
   <b>Аделина Дранова</b>
   <nav>
+    <a href="#segment">Сегмент</a>
     <a href="#zaprude">На запруде</a>
     <a href="#shosse">80-е шоссе</a>
-    <a href="#vestnik">Зимний вестник</a>
     <a href="#partitura">Партитура</a>
+    <a href="#vestnik">Зимний вестник</a>
     <a href="#about">Навыки</a>
   </nav>
 </div></header>
@@ -116,14 +128,64 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 <section class="band hero"><div class="wrap">
   <div>
     <h1>Аделина Дранова</h1>
-    <p class="lead">Портфолио. Дизайн среды и интерьера, костюм и текстиль.</p>
-    <p class="dirs">Концепция, мудборд, плакат и коллаж, зонирование, объёмный макет, эскиз и пошив коллекции.</p>
+    <p class="lead">Портфолио. Графический дизайн, дизайн среды и интерьера, костюм и текстиль.</p>
+    <p class="dirs">Зин, мудборд, плакат и коллаж, зонирование, объёмный макет, эскиз и пошив коллекции.</p>
   </div>
   <div class="covers">
+    <a href="#segment"><picture><source media="(max-width:600px)" srcset="img/seg01.jpg"><img src="img/seg02.jpg" alt="Шахматный конь из зина «Сегмент»"></picture><span>Сегмент<br><small>зин, 2026</small></span></a>
     <a href="#zaprude"><img src="img/za00.jpg" alt="Обложка проекта «На запруде»: бобёр-коряга в банной шапке на зелёном фоне"><span>На запруде<br><small>банный комплекс, 2026</small></span></a>
     <a href="#shosse"><img src="img/sh04.jpg" alt="Макет кафе «80-е шоссе»: красный автобус и здание кафе"><span>80-е шоссе<br><small>кафе, 2025</small></span></a>
-    <a href="#vestnik"><img src="img/ve-cover.jpg" alt="Вышитые снегири на белых карманах красной одежды из коллекции «Зимний вестник»"><span>Зимний вестник<br><small>коллекция одежды, 2025</small></span></a>
     <a href="#partitura"><img src="img/pa00.jpg" alt="Обложка проекта «Партитура»: рука на клавишах и ноты"><span>Партитура<br><small>коворкинг, 2026</small></span></a>
+    <a href="#vestnik"><img src="img/ve-cover.jpg" alt="Вышитые снегири на белых карманах красной одежды из коллекции «Зимний вестник»"><span>Зимний вестник<br><small>коллекция одежды, 2025</small></span></a>
+  </div>
+</div></section>
+
+<!-- ============ СЕГМЕНТ ============ -->
+<section class="band proj" id="segment"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Графический дизайн · зин</p>
+      <h2>Сегмент</h2>
+      <p>Зин задумывался как продолжение работ по изменению пропорций. Мне хотелось поэкспериментировать с формой, поэтому я решила развивать свою идею в этом направлении.</p>
+      <p>Я разделила шахматных коней с изменёнными пропорциями на три части, чтобы каждый мог создать своего, комбинируя детали от других.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Серия работ по изменению пропорций шахматной фигуры</dd>
+      <dt>Роль</dt><dd>Аделина Дранова — автор идеи, иллюстраций и макета зина</dd>
+      <dt>Техники</dt><dd>Рисунок, коллаж, разрезные страницы</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Готовый зин<small>Обложка и страница с двумя горизонтальными разрезами</small></h3>
+    <div class="g zine-final">
+      <button><img src="img/seg01.jpg" alt="Разворот обложки «Сегмента» с белыми фрагментами коня на чёрном фоне" width="1800" height="1269" loading="lazy"></button>
+      <button><img src="img/seg02.jpg" alt="Страница зина с тремя частями шахматного коня" width="909" height="1280" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div class="stage"><h3>Поиск формы<small>Как меняется силуэт коня при наложении, повороте и разрезании</small></h3>
+    <div class="g c3">
+      <button><img src="img/seg04.jpg" alt="Шахматный конь с мягкой растушёвкой" width="907" height="1280" loading="lazy"></button>
+      <button><img src="img/seg03.jpg" alt="Три полупрозрачных силуэта коня разного размера" width="907" height="1280" loading="lazy"></button>
+      <button><img src="img/seg05.jpg" alt="Цельная фигура коня и композиция из её фрагментов" width="907" height="1280" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div class="stage"><h3>Пропорции<small>Три варианта фигуры на модульной сетке</small></h3>
+    <div class="g c3">
+      <button><img src="img/seg06.jpg" alt="Высокий конь с заострёнными ушами" width="907" height="1280" loading="lazy"></button>
+      <button><img src="img/seg07.jpg" alt="Конь с вытянутой мордой и округлой шеей" width="907" height="1280" loading="lazy"></button>
+      <button><img src="img/seg08.jpg" alt="Массивный силуэт коня с широким основанием" width="907" height="1280" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div class="stage"><h3>Черновые развороты<small>От разворота к развороту круг растёт, а силуэт коня меняет пропорции.</small></h3>
+    <div class="g c3 draft-spreads">
+      <button><img src="img/seg09.jpg" alt="Перевёрнутый конь слева и маленький круг справа" width="1280" height="909" loading="lazy"></button>
+      <button><img src="img/seg10.jpg" alt="Белый круг и силуэт коня на тёмном развороте" width="1280" height="909" loading="lazy"></button>
+      <button><img src="img/seg11.jpg" alt="Большой круг и тёмный силуэт коня на светлом развороте" width="1280" height="909" loading="lazy"></button>
+    </div>
   </div>
 </div></section>
 
@@ -195,6 +257,39 @@ dialog .pv{left:8px}dialog .nx{right:8px}
       <button><img src="img/sh09.jpg" alt="Здание кафе, фасад" width="1096" height="672" loading="lazy"></button></div></div>
 </div></section>
 
+<!-- ============ ПАРТИТУРА ============ -->
+<section class="band proj" id="partitura"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн интерьера · коворкинг</p>
+      <h2>Партитура</h2>
+      <p>«Партитура» — коворкинг при музыкальном училище. Столы в нём устроены как клавиши фортепиано: можно работать одному в тишине или собраться с группой за общим столом. Просто и удобно для учёбы.</p>
+      <p>Задача — найти образ, который объединит сосредоточенную работу и общение. В макете чёрные и белые клавиши образуют винтовую лестницу.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, ассоциативная карта, мудборд, графический образ, макет</dd>
+      <dt>Инструменты</dt><dd>Ассоциативная карта, цифровой коллаж, фотомонтаж, объёмное макетирование</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Ассоциативная карта<small>Музыка, офис, коворкинг, ноты, мелодия, коллектив, спокойствие, пространство</small></h3>
+    <div class="g c1"><button><img src="img/pa01.jpg" alt="Ассоциативная карта на нотном стане" width="1600" height="894" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Мудборд и графический образ<small>Люди за работой среди клавиш — образ будущего пространства</small></h3>
+    <div class="g"><button><img src="img/pa02.jpg" alt="Мудборд: ноты, фортепиано, люди за учёбой" width="1600" height="900" loading="lazy"></button><button><img src="img/pa03.jpg" alt="Графический образ: люди стоят на клавишах рояля" width="1572" height="880" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Итоговый макет<small>Винтовая лестница в форме клавиатуры фортепиано</small></h3>
+    <div class="g model-views">
+      <button><img src="img/pa05.jpg" alt="Макет коворкинга со стороны нижних ступеней" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa06.jpg" alt="Общий вид макета с фигурой человека для масштаба" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa07.jpg" alt="Вид сверху: чёрные и белые клавиши по дуге" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa08.jpg" alt="Вид сбоку: лестница и переход к верхнему уровню" width="1152" height="691" loading="lazy"></button>
+    </div>
+  </div>
+</div></section>
+
 <!-- ============ ЗИМНИЙ ВЕСТНИК ============ -->
 <section class="band proj" id="vestnik"><div class="wrap">
   <div class="head">
@@ -238,46 +333,13 @@ dialog .pv{left:8px}dialog .nx{right:8px}
   </div>
 </div></section>
 
-<!-- ============ ПАРТИТУРА ============ -->
-<section class="band proj" id="partitura"><div class="wrap">
-  <div class="head">
-    <div class="about">
-      <p class="kind">Дизайн интерьера · коворкинг</p>
-      <h2>Партитура</h2>
-      <p>«Партитура» — коворкинг при музыкальном училище. Столы в нём устроены как клавиши фортепиано: можно работать одному в тишине или собраться с группой за общим столом. Просто и удобно для учёбы.</p>
-      <p>Задача — найти образ, который объединит сосредоточенную работу и общение. В макете чёрные и белые клавиши образуют винтовую лестницу.</p>
-    </div>
-    <dl class="meta">
-      <dt>Год</dt><dd>2026</dd>
-      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
-      <dt>Роль</dt><dd>Автор: концепция, ассоциативная карта, мудборд, графический образ, макет</dd>
-      <dt>Инструменты</dt><dd>Ассоциативная карта, цифровой коллаж, фотомонтаж, объёмное макетирование</dd>
-    </dl>
-  </div>
-
-  <div class="stage"><h3>Ассоциативная карта<small>Музыка, офис, коворкинг, ноты, мелодия, коллектив, спокойствие, пространство</small></h3>
-    <div class="g c1"><button><img src="img/pa01.jpg" alt="Ассоциативная карта на нотном стане" width="1600" height="894" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Мудборд и графический образ<small>Люди за работой среди клавиш — образ будущего пространства</small></h3>
-    <div class="g"><button><img src="img/pa02.jpg" alt="Мудборд: ноты, фортепиано, люди за учёбой" width="1600" height="900" loading="lazy"></button><button><img src="img/pa03.jpg" alt="Графический образ: люди стоят на клавишах рояля" width="1572" height="880" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Итоговый макет<small>Винтовая лестница в форме клавиатуры фортепиано</small></h3>
-    <div class="g model-views">
-      <button><img src="img/pa05.jpg" alt="Макет коворкинга со стороны нижних ступеней" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa06.jpg" alt="Общий вид макета с фигурой человека для масштаба" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa07.jpg" alt="Вид сверху: чёрные и белые клавиши по дуге" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa08.jpg" alt="Вид сбоку: лестница и переход к верхнему уровню" width="1152" height="691" loading="lazy"></button>
-    </div>
-  </div>
-</div></section>
-
 <!-- ============ НАВЫКИ ============ -->
 <section class="band about-me" id="about"><div class="wrap">
   <h2>Навыки</h2>
   <div class="skills">
     <div><h3>Дизайн среды и интерьера</h3><p>Концепция пространства, функциональное зонирование, работа с образом и атмосферой места</p></div>
     <div><h3>Макетирование</h3><p>Черновые и чистовые объёмные макеты, работа с натуральными материалами</p></div>
-    <div><h3>Графика</h3><p>Мудборды, коллажи, серии плакатов, ассоциативные карты</p></div>
+    <div><h3>Графика</h3><p>Зины, мудборды, коллажи, серии плакатов, ассоциативные карты</p></div>
     <div><h3>Костюм и текстиль</h3><p>Эскизы коллекции, пошив, вышивка гладью, роспись по ткани</p></div>
   </div>
 </div></section>
