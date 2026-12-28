@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аделина Дранова — портфолио</title>
+<meta name="description" content="Портфолио Аделины Драновой. Банный комплекс «На запруде», кафе «80-е шоссе», коллекция одежды «Зимний вестник» и коворкинг «Партитура».">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f1f1ee);--mute:light-dark(#62625e,#a6a6a0);--line:light-dark(#e2e2dd,#2c2c2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;font-weight:700;line-height:1.05;margin:0}
+p{margin:0 0 .8em;max-width:66ch}
+.band{padding-block:clamp(36px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+
+/* top bar */
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+header.top .wrap{display:flex;gap:8px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:56px}
+header.top b{font-family:Unbounded,sans-serif;font-weight:500;font-size:15px}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;padding:8px 0;color:var(--mute)}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+@media(max-width:700px){header.top{position:static}html{scroll-padding-top:0}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(38px,6.4vw,84px);letter-spacing:-.01em}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);margin-top:24px}
+.hero .dirs{color:var(--mute);margin-top:18px;font-size:15px}
+.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.covers a{display:block;text-decoration:none;position:relative}
+.covers img{width:100%;aspect-ratio:3/4.4;object-fit:cover;transition:transform .3s}
+.covers a:hover img{transform:translateY(-4px)}
+.covers span{display:block;font-size:14px;margin-top:8px;line-height:1.3}
+.covers small{color:var(--mute);font-size:13px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.covers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* project bands */
+.proj{background:var(--pb);color:var(--pi)}
+.proj .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:start;margin-bottom:clamp(32px,5vw,64px)}
+.proj h2{font-size:clamp(34px,5.4vw,68px);margin-bottom:22px}
+.proj .kind{font-size:15px;opacity:.75;margin-bottom:14px}
+.proj .about p{font-size:17px}
+dl.meta{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;border-top:1px solid var(--pl);padding-top:18px;font-size:15px}
+dl.meta dt{opacity:.7}
+dl.meta dd{margin:0}
+@media(max-width:860px){.proj .head{grid-template-columns:1fr}}
+.stage{display:grid;grid-template-columns:minmax(150px,2fr) minmax(0,10fr);gap:14px clamp(20px,3vw,40px);padding-block:22px;border-top:1px solid var(--pl)}
+.stage h3{font-family:Onest,sans-serif;font-weight:600;font-size:17px;line-height:1.3}
+.stage h3 small{display:block;font-weight:400;font-size:14px;opacity:.72;margin-top:6px;line-height:1.45}
+@media(max-width:700px){.stage{grid-template-columns:1fr}}
+.g{display:grid;gap:10px;grid-template-columns:repeat(var(--c,2),minmax(0,1fr));align-items:start}
+.g.c1{--c:1}.g.c3{--c:3}
+.g button{all:unset;cursor:zoom-in;display:block}
+.g button:focus-visible{outline:3px solid var(--pa);outline-offset:3px}
+.g img{width:100%;height:auto}
+.g .sp2{grid-column:span 2}
+.dam-model button:not(.sp2) img{aspect-ratio:16/9;object-fit:cover}
+@media(min-width:601px){
+  .garment-details{grid-template-columns:12fr 12fr 11fr}
+}
+@media(max-width:600px){
+  #vestnik .g.c3,.model-views{--c:1}
+}
+.note{font-size:14px;opacity:.75;margin-top:6px}
+
+/* palettes: each project in its own colours, same in both themes */
+#zaprude{--pb:#2d3a2b;--pi:#efe9db;--pl:#4b5a47;--pa:#c9b48a;--pt:#1e271d}
+#shosse{--pb:#c3201f;--pi:#fff;--pl:#e0605f;--pa:#111;--pt:#fff}
+#shosse .stage .g{background:#111;padding:10px}
+#vestnik{--pb:#fff;--pi:#1b1b1b;--pl:#ecdcdc;--pa:#c8102e;color-scheme:light}
+#vestnik h2{color:#c8102e}
+#partitura{--pb:#0e0e0e;--pi:#f3f1ea;--pl:#333;--pa:#f3f1ea;--pt:#0e0e0e}
+
+/* about */
+.about-me .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
+.about-me h2{font-size:clamp(30px,4vw,48px)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:8px}
+.skills h3{font-family:Onest,sans-serif;font-weight:600;font-size:17px;margin-bottom:6px}
+.skills p{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:760px){.about-me .wrap{grid-template-columns:1fr}.skills{grid-template-columns:1fr}}
+footer{color:var(--mute);font-size:14px;padding:20px max(5vw,16px) 32px}
+
+/* viewer */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-width:96vw;max-height:86vh;width:auto;height:auto;margin:auto}
+dialog p{color:#eee;text-align:center;font-size:15px;margin:10px auto 0}
+dialog .x{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+dialog .nv{position:fixed;top:50%;translate:0 -50%;width:44px;height:64px;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;cursor:pointer}
+dialog .pv{left:8px}dialog .nx{right:8px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <b>Аделина Дранова</b>
+  <nav>
+    <a href="#zaprude">На запруде</a>
+    <a href="#shosse">80-е шоссе</a>
+    <a href="#vestnik">Зимний вестник</a>
+    <a href="#partitura">Партитура</a>
+    <a href="#about">Навыки</a>
+  </nav>
+</div></header>
+
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>Аделина Дранова</h1>
+    <p class="lead">Портфолио. Дизайн среды и интерьера, костюм и текстиль.</p>
+    <p class="dirs">Концепция, мудборд, плакат и коллаж, зонирование, объёмный макет, эскиз и пошив коллекции.</p>
+  </div>
+  <div class="covers">
+    <a href="#zaprude"><img src="img/za00.jpg" alt="Обложка проекта «На запруде»: бобёр-коряга в банной шапке на зелёном фоне"><span>На запруде<br><small>банный комплекс, 2026</small></span></a>
+    <a href="#shosse"><img src="img/sh04.jpg" alt="Макет кафе «80-е шоссе»: красный автобус и здание кафе"><span>80-е шоссе<br><small>кафе, 2025</small></span></a>
+    <a href="#vestnik"><img src="img/ve-cover.jpg" alt="Вышитые снегири на белых карманах красной одежды из коллекции «Зимний вестник»"><span>Зимний вестник<br><small>коллекция одежды, 2025</small></span></a>
+    <a href="#partitura"><img src="img/pa00.jpg" alt="Обложка проекта «Партитура»: рука на клавишах и ноты"><span>Партитура<br><small>коворкинг, 2026</small></span></a>
+  </div>
+</div></section>
+
+<!-- ============ НА ЗАПРУДЕ ============ -->
+<section class="band proj" id="zaprude"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн среды · банный комплекс</p>
+      <h2>На запруде</h2>
+      <p>Баня «На запруде» — настоящая бобровая обитель у воды. Крепкий пар, прохладная запруда и душевный уют. Это отдых для тех, кто ценит надёжность, природу и хорошую компанию.</p>
+      <p>Задача — придумать пространство с ярким характером и провести его через все этапы: от образа и графики до объёмного макета. Постройки выглядят как бобровые хатки из веток и мха, а банные домики стоят прямо на воде.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, мудборд, серия плакатов, зонирование, макет</dd>
+      <dt>Инструменты</dt><dd>Цифровой коллаж, плакатная графика; макет — натуральные ветки, мох, искусственный газон</dd>
+      <dt>Участие</dt><dd>Конкурс «Экзамен» на start.hsedesign.ru</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Мудборд<small>Подборка референсов: бобры, лесная река, распаренные веники, мох и кора</small></h3>
+    <div class="g c1"><button><img src="img/za01.jpg" alt="Мудборд: бобры, лесная река, мох, кора, банный таз" width="1600" height="900" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Плакаты<small>Серия из трёх афиш открытия и примерка в лесу</small></h3>
+    <div class="g c1"><button><img src="img/za02.jpg" alt="Серия из трёх плакатов «На запруде»" width="1600" height="739" loading="lazy"></button><button><img src="img/za03.jpg" alt="Плакаты на стволах деревьев в лесу" width="1600" height="772" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Зонирование<small>Женская и мужская бани, спа, джакузи, бани-хатки на воде, вход</small></h3>
+    <div class="g"><button><img src="img/za04.jpg" alt="Схема зонирования банного комплекса" width="1600" height="1123" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Макет<small>Постройки собраны из веток и покрыты мхом, запруда — из настоящих прутьев</small></h3>
+    <div class="g dam-model"><button class="sp2"><img src="img/za05.jpg" alt="Общий вид макета: домики, запруда, вода" width="1600" height="940" loading="lazy"></button>
+      <button><img src="img/za06.jpg" alt="Бани-домики из веток" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za07.jpg" alt="Спа-корпус, покрытый мхом" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za08.jpg" alt="Запруда и хатки на воде" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za09.jpg" alt="Корпус со входом" width="1600" height="985" loading="lazy"></button>
+      <button><img src="img/za10.jpg" alt="Хатки на воде крупным планом" width="1600" height="1038" loading="lazy"></button>
+      <button><img src="img/za11.jpg" alt="Баня-домик из веток" width="1600" height="913" loading="lazy"></button></div></div>
+</div></section>
+
+<!-- ============ 80-Е ШОССЕ ============ -->
+<section class="band proj" id="shosse"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн среды · придорожное кафе</p>
+      <h2>80-е шоссе</h2>
+      <p>Кафе «80-е шоссе» — это дорога, которая ведёт прямо к столику с горячими хот-догами и холодной колой. Кулинарное сердце кафе — красный автобус: из его открытого окна подают сытные дорожные блюда. Газировкой заправляются из бензоколонок, а внутри играет поп-музыка того времени.</p>
+      <p>Задача — передать атмосферу Америки 80-х через пространство, чтобы обед стал путешествием во времени. Образ собран из трёх цветов дорожной графики: красного, чёрного и белого.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2025</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, мудборд, графический образ, зонирование, макет кафе</dd>
+      <dt>Инструменты</dt><dd>Цифровой коллаж, графика; объёмное макетирование</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Мудборд<small>Референсы: дорожные закусочные, неон, шахматный пол, бензоколонки</small></h3>
+    <div class="g c1"><button><img src="img/sh01.jpg" alt="Мудборд: закусочная, бензоколонка, шахматная плитка, красная машина" width="1600" height="898" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Графический образ и зонирование<small>Автобус на трассе — главный символ. На схеме: напитки, фудкорт, выдача еды, столики</small></h3>
+    <div class="g"><button><img src="img/sh02.jpg" alt="Графический образ: красный автобус и дорога" width="1280" height="910" loading="lazy"></button><button><img src="img/sh03.jpg" alt="Схема функционального зонирования кафе" width="1319" height="844" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Макет<small>Автобус-кухня, навес с бензоколонками для напитков и здание кафе</small></h3>
+    <div class="g"><button class="sp2"><img src="img/sh08.jpg" alt="Общий вид макета кафе" width="1600" height="906" loading="lazy"></button>
+      <button><img src="img/sh05.jpg" alt="Навес DRINKS с колонками и автобус" width="1600" height="945" loading="lazy"></button>
+      <button><img src="img/sh07.jpg" alt="Автобус-кухня крупным планом" width="1600" height="1060" loading="lazy"></button>
+      <button><img src="img/sh06.jpg" alt="Макет сбоку" width="1600" height="1196" loading="lazy"></button>
+      <button><img src="img/sh09.jpg" alt="Здание кафе, фасад" width="1096" height="672" loading="lazy"></button></div></div>
+</div></section>
+
+<!-- ============ ЗИМНИЙ ВЕСТНИК ============ -->
+<section class="band proj" id="vestnik"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн костюма · коллекция одежды</p>
+      <h2>Зимний вестник</h2>
+      <p>Молодёжная коллекция одежды и меховых аксессуаров в стиле кэжуал, украшенная ручной вышивкой и росписью по ткани. Главный образ — снегирь, вестник зимы: «Не будь снегиря — разве зима настанет».</p>
+      <p>Задача — передать природную красоту любимой зимней птицы и гармонично соединить ручную вышивку и роспись с джинсовой тканью и экомехом. Рисунки для декора созданы по авторским эскизам и объединяют все модели в одну коллекцию.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2025</dd>
+      <dt>Контекст</dt><dd>Школьная проектная работа по технологии</dd>
+      <dt>Роль</dt><dd>Автор коллекции: исследование аналогов, эскизы, конструкторско-технологическая документация, изготовление, декор</dd>
+      <dt>Инструменты</dt><dd>Вышивка гладью, роспись акриловыми красками по ткани; трикотаж, джинсовая ткань, искусственный мех</dd>
+      <dt>Участие</dt><dd>Показ на XXX Международной научно-практической конференции</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Эскизы<small>Три модели: сарафан, рубашка с брюками, жакет с юбкой</small></h3>
+    <div class="g c3">
+      <button><img src="img/ve-s1.jpg" alt="Эскиз сарафана" width="575" height="797" loading="lazy"></button>
+      <button><img src="img/ve-s2.jpg" alt="Эскиз рубашки и брюк" width="581" height="798" loading="lazy"></button>
+      <button><img src="img/ve-s3.jpg" alt="Эскиз жакета и юбки" width="550" height="741" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div class="stage"><h3>Коллекция<small>Сарафан с накладными карманами и комплект из жилета и юбки</small></h3>
+    <div class="g c3">
+      <button><img src="img/ve-photo2.jpg" alt="Белый сарафан с красной блузой и сумкой из экомеха" width="960" height="1280" loading="lazy"></button>
+      <button><img src="img/ve-photo1.jpg" alt="Два образа из коллекции «Зимний вестник»" width="960" height="1280" loading="lazy"></button>
+      <button><img src="img/ve-photo5.jpg" alt="Жилет с росписью, белая юбка и меховая шапка" width="960" height="1280" loading="lazy"></button>
+    </div>
+  </div>
+
+  <div class="stage"><h3>Детали и декор<small>Вышивка гладью, роспись по ткани и отделка из экомеха</small></h3>
+    <div class="g c3 garment-details">
+      <button><img src="img/ve-photo3.jpg" alt="Роспись на клапане сумки и вышивка на карманах сарафана" width="960" height="1280" loading="lazy"></button>
+      <button><img src="img/ve-photo6.jpg" alt="Вышитые снегири на карманах и варежки из экомеха" width="960" height="1280" loading="lazy"></button>
+      <button><img src="img/ve-photo4.jpg" alt="Снегири на ветке рябины на спинке жилета" width="880" height="1280" loading="lazy"></button>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ ПАРТИТУРА ============ -->
+<section class="band proj" id="partitura"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн интерьера · коворкинг</p>
+      <h2>Партитура</h2>
+      <p>«Партитура» — коворкинг при музыкальном училище. Столы в нём устроены как клавиши фортепиано: можно работать одному в тишине или собраться с группой за общим столом. Просто и удобно для учёбы.</p>
+      <p>Задача — найти образ, который объединит сосредоточенную работу и общение. В макете чёрные и белые клавиши образуют винтовую лестницу.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, ассоциативная карта, мудборд, графический образ, макет</dd>
+      <dt>Инструменты</dt><dd>Ассоциативная карта, цифровой коллаж, фотомонтаж, объёмное макетирование</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Ассоциативная карта<small>Музыка, офис, коворкинг, ноты, мелодия, коллектив, спокойствие, пространство</small></h3>
+    <div class="g c1"><button><img src="img/pa01.jpg" alt="Ассоциативная карта на нотном стане" width="1600" height="894" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Мудборд и графический образ<small>Люди за работой среди клавиш — образ будущего пространства</small></h3>
+    <div class="g"><button><img src="img/pa02.jpg" alt="Мудборд: ноты, фортепиано, люди за учёбой" width="1600" height="900" loading="lazy"></button><button><img src="img/pa03.jpg" alt="Графический образ: люди стоят на клавишах рояля" width="1572" height="880" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Итоговый макет<small>Винтовая лестница в форме клавиатуры фортепиано</small></h3>
+    <div class="g model-views">
+      <button><img src="img/pa05.jpg" alt="Макет коворкинга со стороны нижних ступеней" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa06.jpg" alt="Общий вид макета с фигурой человека для масштаба" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa07.jpg" alt="Вид сверху: чёрные и белые клавиши по дуге" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa08.jpg" alt="Вид сбоку: лестница и переход к верхнему уровню" width="1152" height="691" loading="lazy"></button>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ НАВЫКИ ============ -->
+<section class="band about-me" id="about"><div class="wrap">
+  <h2>Навыки</h2>
+  <div class="skills">
+    <div><h3>Дизайн среды и интерьера</h3><p>Концепция пространства, функциональное зонирование, работа с образом и атмосферой места</p></div>
+    <div><h3>Макетирование</h3><p>Черновые и чистовые объёмные макеты, работа с натуральными материалами</p></div>
+    <div><h3>Графика</h3><p>Мудборды, коллажи, серии плакатов, ассоциативные карты</p></div>
+    <div><h3>Костюм и текстиль</h3><p>Эскизы коллекции, пошив, вышивка гладью, роспись по ткани</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© Аделина Дранова. Все работы на сайте — авторские; на мудбордах — подборки референсов.</div></footer>
+
+<dialog id="view">
+  <button class="x" id="vx" aria-label="Закрыть">×</button>
+  <button class="nv pv" id="vp" aria-label="Предыдущее">‹</button>
+  <button class="nv nx" id="vn" aria-label="Следующее">›</button>
+  <img id="vi" alt="">
+  <p id="vc"></p>
+</dialog>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('.g button')];
+  const dlg=document.getElementById('view'),vi=document.getElementById('vi'),vc=document.getElementById('vc');
+  let cur=0;
+  const show=i=>{cur=(i+btns.length)%btns.length;const im=btns[cur].querySelector('img');vi.src=im.src;vi.alt=im.alt;vc.textContent=im.alt;};
+  btns.forEach((b,i)=>b.addEventListener('click',()=>{show(i);dlg.showModal();}));
+  document.getElementById('vx').onclick=()=>dlg.close();
+  document.getElementById('vp').onclick=()=>show(cur-1);
+  document.getElementById('vn').onclick=()=>show(cur+1);
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+}
+</script>
+</body>
+</html>
