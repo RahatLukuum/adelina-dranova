@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Аделина Дранова — портфолио</title>
-<meta name="description" content="Портфолио Аделины Драновой. Зин «Сегмент», банный комплекс «На запруде», кафе «80-е шоссе», коворкинг «Партитура» и коллекция одежды «Зимний вестник».">
+<meta name="description" content="Портфолио Аделины Драновой. Банный комплекс «На запруде», коворкинг «Партитура», зин «Сегмент», кафе «80-е шоссе» и коллекция одежды «Зимний вестник».">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -45,8 +45,8 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){
   .covers{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .covers a:first-child{grid-column:span 2}
-  .covers a:first-child img{aspect-ratio:595/420}
+  .covers a[href="#segment"]{grid-column:span 2}
+  .covers a[href="#segment"] img{aspect-ratio:595/420}
 }
 
 /* project bands */
@@ -122,10 +122,10 @@ dialog .pv{left:8px}dialog .nx{right:8px}
 <header class="top"><div class="wrap">
   <b>Аделина Дранова</b>
   <nav>
-    <a href="#segment">Сегмент</a>
     <a href="#zaprude">На запруде</a>
-    <a href="#shosse">80-е шоссе</a>
     <a href="#partitura">Партитура</a>
+    <a href="#segment">Сегмент</a>
+    <a href="#shosse">80-е шоссе</a>
     <a href="#vestnik">Зимний вестник</a>
     <a href="#about">Навыки</a>
   </nav>
@@ -138,11 +138,81 @@ dialog .pv{left:8px}dialog .nx{right:8px}
     <p class="dirs">Зин, мудборд, плакат и коллаж, зонирование, объёмный макет, эскиз и пошив коллекции.</p>
   </div>
   <div class="covers">
-    <a href="#segment"><picture><source media="(max-width:600px)" srcset="img/seg01.jpg"><img src="img/seg02.jpg" alt="Шахматный конь из зина «Сегмент»"></picture><span>Сегмент<br><small>зин, 2026</small></span></a>
     <a href="#zaprude"><img src="img/za00.jpg" alt="Обложка проекта «На запруде»: бобёр-коряга в банной шапке на зелёном фоне"><span>На запруде<br><small>банный комплекс, 2026</small></span></a>
-    <a href="#shosse"><img src="img/sh04.jpg" alt="Макет кафе «80-е шоссе»: красный автобус и здание кафе"><span>80-е шоссе<br><small>кафе, 2025</small></span></a>
     <a href="#partitura"><img src="img/pa00.jpg" alt="Обложка проекта «Партитура»: рука на клавишах и ноты"><span>Партитура<br><small>коворкинг, 2026</small></span></a>
+    <a href="#segment"><picture><source media="(max-width:600px)" srcset="img/seg01.jpg"><img src="img/seg02.jpg" alt="Шахматный конь из зина «Сегмент»"></picture><span>Сегмент<br><small>зин, 2026</small></span></a>
+    <a href="#shosse"><img src="img/sh04.jpg" alt="Макет кафе «80-е шоссе»: красный автобус и здание кафе"><span>80-е шоссе<br><small>кафе, 2025</small></span></a>
     <a href="#vestnik"><img src="img/ve-cover.jpg" alt="Вышитые снегири на белых карманах красной одежды из коллекции «Зимний вестник»"><span>Зимний вестник<br><small>коллекция одежды, 2025</small></span></a>
+  </div>
+</div></section>
+
+<!-- ============ НА ЗАПРУДЕ ============ -->
+<section class="band proj" id="zaprude"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн среды · банный комплекс</p>
+      <h2>На запруде</h2>
+      <p>Баня «На запруде» — настоящая бобровая обитель у воды. Крепкий пар, прохладная запруда и душевный уют. Это отдых для тех, кто ценит надёжность, природу и хорошую компанию.</p>
+      <p>Задача — придумать пространство с ярким характером и провести его через все этапы: от образа и графики до объёмного макета. Постройки выглядят как бобровые хатки из веток и мха, а банные домики стоят прямо на воде.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, мудборд, серия плакатов, зонирование, макет</dd>
+      <dt>Инструменты</dt><dd>Цифровой коллаж, плакатная графика; макет — натуральные ветки, мох, искусственный газон</dd>
+      <dt>Участие</dt><dd>Конкурс «Экзамен» на start.hsedesign.ru</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Мудборд<small>Подборка референсов: бобры, лесная река, распаренные веники, мох и кора</small></h3>
+    <div class="g c1"><button><img src="img/za01.jpg" alt="Мудборд: бобры, лесная река, мох, кора, банный таз" width="1600" height="900" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Плакаты<small>Серия из трёх афиш открытия и примерка в лесу</small></h3>
+    <div class="g c1"><button><img src="img/za02.jpg" alt="Серия из трёх плакатов «На запруде»" width="1600" height="739" loading="lazy"></button><button><img src="img/za03.jpg" alt="Плакаты на стволах деревьев в лесу" width="1600" height="772" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Зонирование<small>Женская и мужская бани, спа, джакузи, бани-хатки на воде, вход</small></h3>
+    <div class="g"><button><img src="img/za04.jpg" alt="Схема зонирования банного комплекса" width="1600" height="1123" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Макет<small>Постройки собраны из веток и покрыты мхом, запруда — из настоящих прутьев</small></h3>
+    <div class="g dam-model"><button class="sp2"><img src="img/za05.jpg" alt="Общий вид макета: домики, запруда, вода" width="1600" height="940" loading="lazy"></button>
+      <button><img src="img/za06.jpg" alt="Бани-домики из веток" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za07.jpg" alt="Спа-корпус, покрытый мхом" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za08.jpg" alt="Запруда и хатки на воде" width="1600" height="900" loading="lazy"></button>
+      <button><img src="img/za09.jpg" alt="Корпус со входом" width="1600" height="985" loading="lazy"></button>
+      <button><img src="img/za10.jpg" alt="Хатки на воде крупным планом" width="1600" height="1038" loading="lazy"></button>
+      <button><img src="img/za11.jpg" alt="Баня-домик из веток" width="1600" height="913" loading="lazy"></button></div></div>
+</div></section>
+
+<!-- ============ ПАРТИТУРА ============ -->
+<section class="band proj" id="partitura"><div class="wrap">
+  <div class="head">
+    <div class="about">
+      <p class="kind">Дизайн интерьера · коворкинг</p>
+      <h2>Партитура</h2>
+      <p>«Партитура» — коворкинг при музыкальном училище. Столы в нём устроены как клавиши фортепиано: можно работать одному в тишине или собраться с группой за общим столом. Просто и удобно для учёбы.</p>
+      <p>Задача — найти образ, который объединит сосредоточенную работу и общение. В макете чёрные и белые клавиши образуют винтовую лестницу.</p>
+    </div>
+    <dl class="meta">
+      <dt>Год</dt><dd>2026</dd>
+      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
+      <dt>Роль</dt><dd>Автор: концепция, ассоциативная карта, мудборд, графический образ, макет</dd>
+      <dt>Инструменты</dt><dd>Ассоциативная карта, цифровой коллаж, фотомонтаж, объёмное макетирование</dd>
+    </dl>
+  </div>
+
+  <div class="stage"><h3>Ассоциативная карта<small>Музыка, офис, коворкинг, ноты, мелодия, коллектив, спокойствие, пространство</small></h3>
+    <div class="g c1"><button><img src="img/pa01.jpg" alt="Ассоциативная карта на нотном стане" width="1600" height="894" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Мудборд и графический образ<small>Люди за работой среди клавиш — образ будущего пространства</small></h3>
+    <div class="g"><button><img src="img/pa02.jpg" alt="Мудборд: ноты, фортепиано, люди за учёбой" width="1600" height="900" loading="lazy"></button><button><img src="img/pa03.jpg" alt="Графический образ: люди стоят на клавишах рояля" width="1572" height="880" loading="lazy"></button></div></div>
+
+  <div class="stage"><h3>Итоговый макет<small>Винтовая лестница в форме клавиатуры фортепиано</small></h3>
+    <div class="g model-views">
+      <button><img src="img/pa05.jpg" alt="Макет коворкинга со стороны нижних ступеней" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa06.jpg" alt="Общий вид макета с фигурой человека для масштаба" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa07.jpg" alt="Вид сверху: чёрные и белые клавиши по дуге" width="1152" height="691" loading="lazy"></button>
+      <button><img src="img/pa08.jpg" alt="Вид сбоку: лестница и переход к верхнему уровню" width="1152" height="691" loading="lazy"></button>
+    </div>
   </div>
 </div></section>
 
@@ -189,43 +259,6 @@ dialog .pv{left:8px}dialog .nx{right:8px}
   </div>
 </div></section>
 
-<!-- ============ НА ЗАПРУДЕ ============ -->
-<section class="band proj" id="zaprude"><div class="wrap">
-  <div class="head">
-    <div class="about">
-      <p class="kind">Дизайн среды · банный комплекс</p>
-      <h2>На запруде</h2>
-      <p>Баня «На запруде» — настоящая бобровая обитель у воды. Крепкий пар, прохладная запруда и душевный уют. Это отдых для тех, кто ценит надёжность, природу и хорошую компанию.</p>
-      <p>Задача — придумать пространство с ярким характером и провести его через все этапы: от образа и графики до объёмного макета. Постройки выглядят как бобровые хатки из веток и мха, а банные домики стоят прямо на воде.</p>
-    </div>
-    <dl class="meta">
-      <dt>Год</dt><dd>2026</dd>
-      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
-      <dt>Роль</dt><dd>Автор: концепция, мудборд, серия плакатов, зонирование, макет</dd>
-      <dt>Инструменты</dt><dd>Цифровой коллаж, плакатная графика; макет — натуральные ветки, мох, искусственный газон</dd>
-      <dt>Участие</dt><dd>Конкурс «Экзамен» на start.hsedesign.ru</dd>
-    </dl>
-  </div>
-
-  <div class="stage"><h3>Мудборд<small>Подборка референсов: бобры, лесная река, распаренные веники, мох и кора</small></h3>
-    <div class="g c1"><button><img src="img/za01.jpg" alt="Мудборд: бобры, лесная река, мох, кора, банный таз" width="1600" height="900" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Плакаты<small>Серия из трёх афиш открытия и примерка в лесу</small></h3>
-    <div class="g c1"><button><img src="img/za02.jpg" alt="Серия из трёх плакатов «На запруде»" width="1600" height="739" loading="lazy"></button><button><img src="img/za03.jpg" alt="Плакаты на стволах деревьев в лесу" width="1600" height="772" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Зонирование<small>Женская и мужская бани, спа, джакузи, бани-хатки на воде, вход</small></h3>
-    <div class="g"><button><img src="img/za04.jpg" alt="Схема зонирования банного комплекса" width="1600" height="1123" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Макет<small>Постройки собраны из веток и покрыты мхом, запруда — из настоящих прутьев</small></h3>
-    <div class="g dam-model"><button class="sp2"><img src="img/za05.jpg" alt="Общий вид макета: домики, запруда, вода" width="1600" height="940" loading="lazy"></button>
-      <button><img src="img/za06.jpg" alt="Бани-домики из веток" width="1600" height="900" loading="lazy"></button>
-      <button><img src="img/za07.jpg" alt="Спа-корпус, покрытый мхом" width="1600" height="900" loading="lazy"></button>
-      <button><img src="img/za08.jpg" alt="Запруда и хатки на воде" width="1600" height="900" loading="lazy"></button>
-      <button><img src="img/za09.jpg" alt="Корпус со входом" width="1600" height="985" loading="lazy"></button>
-      <button><img src="img/za10.jpg" alt="Хатки на воде крупным планом" width="1600" height="1038" loading="lazy"></button>
-      <button><img src="img/za11.jpg" alt="Баня-домик из веток" width="1600" height="913" loading="lazy"></button></div></div>
-</div></section>
-
 <!-- ============ 80-Е ШОССЕ ============ -->
 <section class="band proj" id="shosse"><div class="wrap">
   <div class="head">
@@ -255,39 +288,6 @@ dialog .pv{left:8px}dialog .nx{right:8px}
       <button><img src="img/sh07.jpg" alt="Автобус-кухня крупным планом" width="1600" height="1060" loading="lazy"></button>
       <button><img src="img/sh06.jpg" alt="Макет сбоку" width="1600" height="1196" loading="lazy"></button>
       <button><img src="img/sh09.jpg" alt="Здание кафе, фасад" width="1096" height="672" loading="lazy"></button></div></div>
-</div></section>
-
-<!-- ============ ПАРТИТУРА ============ -->
-<section class="band proj" id="partitura"><div class="wrap">
-  <div class="head">
-    <div class="about">
-      <p class="kind">Дизайн интерьера · коворкинг</p>
-      <h2>Партитура</h2>
-      <p>«Партитура» — коворкинг при музыкальном училище. Столы в нём устроены как клавиши фортепиано: можно работать одному в тишине или собраться с группой за общим столом. Просто и удобно для учёбы.</p>
-      <p>Задача — найти образ, который объединит сосредоточенную работу и общение. В макете чёрные и белые клавиши образуют винтовую лестницу.</p>
-    </div>
-    <dl class="meta">
-      <dt>Год</dt><dd>2026</dd>
-      <dt>Контекст</dt><dd>Учебный проект, направление «Дизайн среды и интерьера», start.hsedesign.ru</dd>
-      <dt>Роль</dt><dd>Автор: концепция, ассоциативная карта, мудборд, графический образ, макет</dd>
-      <dt>Инструменты</dt><dd>Ассоциативная карта, цифровой коллаж, фотомонтаж, объёмное макетирование</dd>
-    </dl>
-  </div>
-
-  <div class="stage"><h3>Ассоциативная карта<small>Музыка, офис, коворкинг, ноты, мелодия, коллектив, спокойствие, пространство</small></h3>
-    <div class="g c1"><button><img src="img/pa01.jpg" alt="Ассоциативная карта на нотном стане" width="1600" height="894" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Мудборд и графический образ<small>Люди за работой среди клавиш — образ будущего пространства</small></h3>
-    <div class="g"><button><img src="img/pa02.jpg" alt="Мудборд: ноты, фортепиано, люди за учёбой" width="1600" height="900" loading="lazy"></button><button><img src="img/pa03.jpg" alt="Графический образ: люди стоят на клавишах рояля" width="1572" height="880" loading="lazy"></button></div></div>
-
-  <div class="stage"><h3>Итоговый макет<small>Винтовая лестница в форме клавиатуры фортепиано</small></h3>
-    <div class="g model-views">
-      <button><img src="img/pa05.jpg" alt="Макет коворкинга со стороны нижних ступеней" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa06.jpg" alt="Общий вид макета с фигурой человека для масштаба" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa07.jpg" alt="Вид сверху: чёрные и белые клавиши по дуге" width="1152" height="691" loading="lazy"></button>
-      <button><img src="img/pa08.jpg" alt="Вид сбоку: лестница и переход к верхнему уровню" width="1152" height="691" loading="lazy"></button>
-    </div>
-  </div>
 </div></section>
 
 <!-- ============ ЗИМНИЙ ВЕСТНИК ============ -->
